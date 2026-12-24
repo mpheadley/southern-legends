@@ -57,7 +57,7 @@ export default function ClosingSection({ shareUrl, title, excerpt, podcastUrls }
       <div className="profile-closing-share">
         <ShareButtons url={shareUrl} title={title} description={excerpt ?? ""} podcastUrls={podcastUrls} />
         <p className="text-sm text-center mt-6" style={{ color: "rgba(255,255,255,0.75)", maxWidth: "26rem" }}>
-          Southern Legends is independent and reader-supported. No paywall, no sponsors deciding who gets written about.
+          Southern Legends is independent and reader-supported.
         </p>
         {/* Marks this view as already asking for support: the site-wide band skips a second ask. */}
         <span data-sl-ask="support" hidden />
